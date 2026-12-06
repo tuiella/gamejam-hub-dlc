@@ -26,3 +26,9 @@ GameJam Hub에서 내려받는 콘텐츠 팩입니다. 호스트가 **설정 →
    ```
 
 `packs/`와 `index.json`은 `build.py`가 만듭니다. 직접 고치지 마세요.
+
+## 저작권
+
+© 2026 Risarena. 모든 권리 보유(All rights reserved).
+
+템플릿은 GameJam Hub 앱에서 내려받아 자기 프로젝트에 쓰는 용도로 제공합니다. 템플릿 묶음 자체를 허락 없이 복제해 재배포할 수 없습니다.
